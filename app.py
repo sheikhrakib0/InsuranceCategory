@@ -44,3 +44,4 @@ def predict(data: UserInput):
         return JSONResponse(status_code=200, content={"Response": prediction})
     except Exception as e:
         return JSONResponse(status_code = 500, content = str(e))
+

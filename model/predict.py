@@ -2,7 +2,7 @@ import pickle
 import pandas as pd
 
 # importing model
-with open("Model/model.pkl", 'rb') as f:
+with open("model/model.pkl", 'rb') as f:
     model = pickle.load(f)
 
 # Model version(model version will come from mlflow)
